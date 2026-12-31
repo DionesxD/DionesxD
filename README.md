@@ -8,6 +8,15 @@ By day that means Active Directory, Linux, firewalls and logs. After hours, it m
 
 <img src="./assets/terminal.svg" width="100%" alt="Terminal. whoami: Johnny Alejandro, IT, security, infrastructure, AI, Rio de Janeiro. uptime: 7+ years in IT, 2+ of them teaching it. Motto: Build things. Break things. Understand things.">
 
+## ClimaRio IOC · [IOC Community](https://github.com/DionesxD/ioc-community)
+
+A branch office lost its primary link. Did the backup take over, or is the entire site offline? I used to check several screens for the answer. I built IOC to bring monitoring, alerts and Zammad tickets together.
+
+In the **public edition**, you can simulate a failure and see how the dashboard tells a missed reading from an outage. I rebuilt the demo with fictional data. The corporate implementation stays private.
+
+- **[Academia ADVPL](https://www.linkedin.com/feed/update/urn:li:activity:7503542241186193409/)** started inside IOC. Drawing on my teaching experience, I built a space where developers can practice on simulated tickets without changing the production ERP.
+- **CronOS** gave a 2016 tablet a second life as an operations terminal. I compiled a LineageOS-based ROM and built a launcher for checking alerts and confirming actions.
+
 ## Prometeus
 
 **A personal assistant that lives in my house.** An old-fashioned pantheon with a modern job: Prometeus takes the question and either answers it or hands it to the god who knows the subject. Each one has its own personality and its own voice.
@@ -22,10 +31,9 @@ By day that means Active Directory, Linux, firewalls and logs. After hours, it m
 
 **[See the public version](https://github.com/DionesxD/prometeus-publico)**. It has a demo mode with sample data, so you can look around without a server. The one running my house stays private.
 
-## Also on the bench
+## Security and automation
 
-- **Security Lab**: The security side of Prometeus: training environments, who authorized what and for how long, and evidence with its source attached. A watcher called Cérbero warns me when a new device or open port shows up on my network. *Private.*
-- **[IOC Community](https://github.com/DionesxD/ioc-community)**: A dashboard for networks with several sites: what is down, since when, and whether the backup link took over. You can cut a link yourself and watch it react. Written from scratch with fictional data, because the one I use at work (Painel IOC, integrated with MikroTik) is private. *Public.*
+- **Security Lab · Hades & Cérbero**: The security side of Prometeus: training environments, who authorized what and for how long, and evidence with its source attached. A watcher called Cérbero warns me when a new device or open port shows up on my network. *Private.*
 - **[Instalador](https://github.com/DionesxD/InstaladorProgramasEssenciais)**: I got tired of setting up Windows machines by hand, so I wrote a PowerShell tool with a real interface. It installs through Winget and falls back to local installers when that fails. *Public.*
 
 ## Built for small businesses
