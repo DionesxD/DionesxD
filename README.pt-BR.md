@@ -8,6 +8,15 @@ De dia, isso significa Active Directory, Linux, firewall e log. Fora do expedien
 
 <img src="./assets/terminal.pt-BR.svg" width="100%" alt="Terminal. whoami: Johnny Alejandro, TI, segurança, infraestrutura, IA, Rio de Janeiro. uptime: 7+ anos em TI, mais de 2 deles dando aula. Lema: Construir. Quebrar. Entender.">
 
+## ClimaRio IOC · [IOC Community](https://github.com/DionesxD/ioc-community)
+
+Uma filial perdeu o link principal. O reserva assumiu ou a unidade inteira ficou sem acesso? Eu costumava procurar a resposta em várias telas. Criei o IOC para reunir monitoramento, alertas e chamados do Zammad.
+
+Na **edição pública**, você pode simular uma queda e observar como o painel distingue uma falha de coleta de uma indisponibilidade real. Reescrevi a demonstração com dados fictícios. A implementação corporativa continua privada.
+
+- **[Academia ADVPL](https://www.linkedin.com/feed/update/urn:li:activity:7503542241186193409/)** nasceu dentro do IOC. Aproveitei minha experiência como professor para criar exercícios com chamados simulados, onde é possível praticar sem alterar o ERP de produção.
+- **CronOS** transformou um tablet de 2016 em terminal de operações. Compilei uma ROM baseada no LineageOS e criei um launcher para consultar alertas e confirmar ações.
+
 ## Prometeus
 
 **Um assistente pessoal que mora na minha casa.** Um panteão antigo com um trabalho moderno: o Prometeus recebe a pergunta e responde, ou passa para o deus que entende do assunto. Cada um tem personalidade e voz próprias.
@@ -22,10 +31,9 @@ De dia, isso significa Active Directory, Linux, firewall e log. Fora do expedien
 
 **[Veja a versão pública](https://github.com/DionesxD/prometeus-publico)**. Ela tem um modo de demonstração com dados de exemplo, para conhecer sem montar servidor. A que cuida da minha casa continua privada.
 
-## Também na bancada
+## Segurança e automação
 
-- **Security Lab**: O lado de segurança do Prometeus: ambientes de treino, quem autorizou o quê e por quanto tempo, e evidências sempre com a origem. Um vigia chamado Cérbero me avisa quando surge um aparelho ou uma porta aberta nova na minha rede. *Privado.*
-- **[IOC Community](https://github.com/DionesxD/ioc-community)**: Painel para redes com várias unidades: o que caiu, desde quando e se o link reserva assumiu. Dá para derrubar um link e ver a reação. Feito do zero com dados fictícios, porque o que uso no trabalho (Painel IOC, integrado ao MikroTik) é privado. *Público.*
+- **Security Lab · Hades & Cérbero**: O lado de segurança do Prometeus: ambientes de treino, quem autorizou o quê e por quanto tempo, e evidências sempre com a origem. Um vigia chamado Cérbero me avisa quando surge um aparelho ou uma porta aberta nova na minha rede. *Privado.*
 - **[Instalador](https://github.com/DionesxD/InstaladorProgramasEssenciais)**: Cansei de preparar máquina Windows na mão e escrevi uma ferramenta em PowerShell com interface de verdade. Instala pelo Winget e, se falhar, usa os instaladores locais. *Público.*
 
 ## Feitos para pequenos negócios
